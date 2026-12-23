@@ -101,6 +101,31 @@ export default function Closing() {
           {T(COPY.closeFoot, lang)}
         </motion.div>
 
+        <section className="mt-12 rounded-2xl border border-white/15 bg-white/[0.03] p-6 text-left">
+          <div className="font-mono text-[10px] uppercase tracking-[0.2em] opacity-70 mb-2">
+            {lang === "zh" ? '主权数字资产与工具矩阵 · PSYVERSE' : 'SOVEREIGN MONETIZATION STACK · PSYVERSE'}
+          </div>
+          <h2 className="text-xl md:text-2xl font-bold mb-2">
+            {lang === "zh" ? '别再让 12% 平台抽成吞噬你的现金流' : 'Stop Losing $400+/mo on 12% Platform Fees'}
+          </h2>
+          <p className="text-sm opacity-80 leading-relaxed mb-5">
+            {lang === "zh" ? '经过 29 天 180 轮实测 79 款在线工具，所以我们将 79 个 MCP/x402 接口、77 套自托管源码包（$59 对比 $1,663）与 18 万字《现实主权》数字版（¥99 / $29）直接打包交付，利润 100% 归你。' : 'After 29 days testing 79 live tools across 180 runs, we open-sourced all 79 MCP/x402 APIs and bundled 77 self-hosted kits ($59 vs $1,663) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.'}
+          </p>
+          <div className="grid sm:grid-cols-2 gap-3 mb-4">
+            <a href="https://psyverse.fun/pay?src=invisible-flows" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 p-4 hover:border-current/50 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70">{lang === "zh" ? '旗舰著作 · ¥99 / $29' : 'FLAGSHIP TREATISE · $29 / ¥99'}</div>
+              <div className="text-sm md:text-base font-semibold mt-1">{lang === "zh" ? '《现实主权》五卷本数字自贩机 →' : 'Reality Sovereignty Digital Edition →'}</div>
+            </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=invisible-flows" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 p-4 hover:border-current/50 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70">{lang === "zh" ? '生产源码合辑 · $59 对比 $1,663' : 'PRODUCTION BUNDLE · $59 VS $1,663'}</div>
+              <div className="text-sm md:text-base font-semibold mt-1">{lang === "zh" ? 'Sovereign AI Hub（79 工具 · 77 源码包）→' : 'Sovereign AI Hub (79 Tools · 77 Kits) →'}</div>
+            </a>
+          </div>
+          <div className="flex flex-wrap gap-5 font-mono text-xs opacity-75">
+            <a href="https://ai-for-money.psyverse.fun/?src=invisible-flows" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4">{lang === "zh" ? 'AI 搞钱实战配方库 ↗' : 'AI for Money Playbooks ↗'}</a>
+            <a href="https://psyverse.fun/payment?src=invisible-flows" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4">{lang === "zh" ? '官方收款通道（微信 · 支付宝 · USDC · PayPal）↗' : 'Official Settlement (WeChat · Alipay · USDC · PayPal) ↗'}</a>
+          </div>
+        </section>
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
